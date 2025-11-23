@@ -1,0 +1,3 @@
+C:/Users/tepic/CLionProjects/CSC450Mod7/cmake-build-debug/CMakeFiles/CSC450Mod7.dir
+C:/Users/tepic/CLionProjects/CSC450Mod7/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/tepic/CLionProjects/CSC450Mod7/cmake-build-debug/CMakeFiles/rebuild_cache.dir
